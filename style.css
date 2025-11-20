@@ -1,0 +1,86 @@
+body{
+    display: grid;
+    grid-template-columns: 0.5fr 4fr 0.5fr;
+    grid-template-rows: 20vh 30vh 60vh 35vh;
+    align-self: stretch;
+    justify-self: stretch;
+    background-image: url(./img/winter_bg3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h1{
+    text-align: center;
+    background-color: #545454;
+    margin: 0;
+    color: beige;
+    font-size: 60px;
+    border: 2px solid red;
+}
+#jultomten1{
+    justify-self: right;
+}
+#day_box{
+    grid-column: 2/3;
+    border: 1px solid yellow;
+    margin: 20px 250px;
+    background-color: #545454;
+}
+#day_box ul{
+    list-style: square;
+    color:white;
+}
+#christmas{
+    color: red;
+    background-color: white;
+    margin-right: 170px;
+}
+#newyears{
+    background-color: #F6BE00;
+    margin-right: 170px;
+}
+.kalender {
+    justify-self: center;
+    background: #F6E9DC;
+    width: fit-content;
+    border: 2px solid black;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-column: 2/3;
+    grid-row: 3/5;
+    margin-bottom: 100px;
+}
+
+.kalender h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-align: center;
+    border: 2px solid #d66;
+    background: lightgray;
+    font-size: 20px;
+}
+
+.kalender h1 {
+    margin: 0;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 40px;
+    border: 2px solid #d66;
+    background: #F6E9DC;
+    color: black;
+}
+
+.kalender h1.red {
+    color: #ff6347;
+    font-weight: bold;
+}
+
+a{
+    font-size: 30px;
+    grid-column: 2/3;
+    grid-row: 5/6;
+    text-align: center;
+    font-weight: bold;
+    color: beige;
+    text-decoration: none;
+}
